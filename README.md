@@ -14,7 +14,7 @@ Working examples for the [MetalCharts metals price API](https://metalcharts.org/
 
 | Language | Install | Source |
 |---|---|---|
-| Python 3.9+ | `pip install git+https://github.com/maxcash2147/metalcharts-python` | [metalcharts-python](https://github.com/maxcash2147/metalcharts-python) |
+| Python 3.9+ | `pip install metalcharts` | [PyPI](https://pypi.org/project/metalcharts/), [source](https://github.com/maxcash2147/metalcharts-python) |
 | JavaScript / TypeScript (Node 18+, Bun, Deno, edge) | `npm install github:maxcash2147/metalcharts-js` | [metalcharts-js](https://github.com/maxcash2147/metalcharts-js) |
 
 Both read the key from `METALCHARTS_API_KEY`, raise typed errors for plan and rate limits, and handle the live price stream with reconnects:
